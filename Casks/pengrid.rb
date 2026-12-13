@@ -1,9 +1,9 @@
 cask "pengrid" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.7.12"
-  sha256 arm:   "e38a3f1a699d94fa26fda79d13597c571da70411e9a281593236f4e4384724cd",
-         intel: "56f7e1ed9f4b10b4eeb9db458dce6ecd60148bf2455cbb22b8bf18b48ebb3d19"
+  version "0.7.15"
+  sha256 arm:   "e39f1b52f8cd8a0ffdf350bc1f5afa63d5ff5d3e253e26f8d0484a5fe3357cdb",
+         intel: "25f0c193ea3ea919de9cca3cfe418c44760792b97b6997b3024670ef769d0cdc"
 
   url "https://pengrid.app/releases/Pengrid-#{version}-#{arch}.dmg"
   name "Pengrid"
